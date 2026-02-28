@@ -1,0 +1,677 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Letras & Traduções - Coleção Gen Z & Clássicos</title>
+    <style>
+        /* Configurações Gerais conforme solicitado */
+        body {
+            background-color: yellow; /* Fundo Amarelo */
+            color: navy; /* Letras Azul Navy */
+            font-style: italic; /* Texto em Itálico */
+            font-family: 'Georgia', 'Times New Roman', serif; /* Fonte serifada combina bem com itálico */
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0;
+            border-bottom: 2px solid navy;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            border-bottom: 1px solid navy;
+            padding-bottom: 10px;
+            margin-top: 40px;
+        }
+
+        h3 {
+            font-size: 1.4rem;
+            margin-bottom: 5px;
+        }
+
+        .song-card {
+            background-color: rgba(255, 255, 255, 0.2); /* Leve destaque no card */
+            border: 2px solid navy;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 30px;
+            box-shadow: 5px 5px 0px navy;
+        }
+
+        .lyrics-section {
+            margin-top: 15px;
+            white-space: pre-line; /* Respeita quebras de linha */
+            font-size: 1.1rem;
+        }
+
+        .translation-section {
+            display: none; /* Escondido por padrão */
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px dashed navy;
+            white-space: pre-line;
+            font-size: 1.1rem;
+        }
+
+        .translation-section.visible {
+            display: block;
+        }
+
+        button {
+            background-color: navy;
+            color: yellow;
+            border: none;
+            padding: 10px 20px;
+            font-size: 1rem;
+            font-style: italic;
+            cursor: pointer;
+            border-radius: 5px;
+            margin-top: 10px;
+            transition: transform 0.2s;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            background-color: #000050;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            border-top: 2px solid navy;
+            font-size: 0.9rem;
+        }
+
+        /* Ajuste para mobile */
+        @media (max-width: 600px) {
+            h1 { font-size: 1.8rem; }
+            .container { padding: 10px; }
+            .song-card { padding: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Coleção Musical</h1>
+            <p>Letras Originais e Traduções</p>
+        </header>
+
+        <main id="songs-container">
+            <!-- As músicas serão inseridas aqui via JavaScript para organizar o conteúdo -->
+        </main>
+
+        <footer>
+            <p>Desenvolvido com base no arquivo 2.0.docx</p>
+        </footer>
+    </div>
+
+    <script>
+        // Dados das músicas extraídos do arquivo
+        const songs = [
+            {
+                title: "GEN Z LUV",
+                artist: "Central Cee",
+                original: `When our children ask us how did we meet, I'm tellin' them, "Gen Z love"
+"FYP love, IG love"
+My crisis ain't from cost of living
+I think 'bout death like, "God forbid it"
+American Express got no limit
+Career consists of lots of women
+How can I convince you I'm not the villain?
+Shit's dramatic like opera singin'
+Down on one knee, I got a proposition
+In the past I was not consistent
+Out of these girls, you're top division
+Can't downgrade and lower my standard
+When I first saw you on the 'Gram, bae, I was in awe and showin' the mandem
+Askin' advice, "How can I slide in there?"
+Usin' words not my usual language
+I clocked that you just came out of a breakup
+Been on your social media ranting
+Slid up and replied to your story, you ain't responded, I wanna unsend it
+Got me stalkin' your Facebook page and preeing your friends list
+Saw that you followed a fellow acquaintance
+You ain't even mine, yet I'm feelin' envious
+Promiscuous chick make me wanna risk it, I like how you're real uncensored
+
+(Refrão)
+When our children ask us how did we meet
+I'm tellin' them, "Gen Z love, FYP love, IG love"
+Saw her on the Explore Page, like, I need to explore deeper
+Suggested accounts said that we got mutuals
+But you don't fuck with them, me neither
+When I'm with you, I get baby fever
+I met your mum on the FYP
+We're young and our love's Gen Z
+Mum said that it ain't gon' last
+I'm tellin' her, "We gon' see"
+They say our relationship is childish
+You're my baby, so I agree
+Started with an IG like
+Now you're down to ride, just like a G
+
+(Verso 2)
+If it weren't for the algorithm, I wouldn't have found my woman
+We're messin' around and act like kids, give me a nostalgic feelin'
+Took you on all of them trips, now you got my accountant trippin'
+Sent you a thousand roses, not like you're local, a thousand miles I've driven
+You ain't even gave me the ick yet, I ain't even seen red flags yet
+Get mad and you call me a dickhead, got me addicted, feel like a crackhead
+Passenger seat just givin' me side-eye, it's giving main-character syndrome
+You ain't gotta connect to the Wi-Fi, let's just talk and put down the iPhone
+She liked my post, I liked her post
+Love at first sight, love at first scroll
+I ain't perfect, I'm tryna learn though
+I hope it's worth it when we turn old
+Still recoverin', I'm not okay
+So I'm paranoid that she won't stay
+I might catch a whine, this ain't Soul Train
+I'm afraid this ain't like the old days`,
+                translation: `Quando nossos filhos nos perguntarem como nos conhecemos
+Vou dizer pra eles, "Amor da Geração Z, amor de TikTok, amor de Instagram"
+
+[Verso 1]
+Minha crise não veio dos custos de vida
+Penso na morte, tipo, "Deus me perdoe"
+American Express não tem limite
+Minha carreira consiste em muitas mulheres
+Como posso te convencer que não sou o vilão?
+Essa porra é dramática igual um show de ópera
+De joelhos, tenho uma proposta
+No passado eu não era consistente
+Comparada a essas minas, você é da primeira divisão
+Não posso me rebaixar e abaixar meus padrões
+Quando te vi pela primeira vez no Instagram, amor, eu fiquei admirado e mostrei pros caras
+Pedindo conselhos, "Como posso dar em cima?" Usando palavras que não são do meu linguajar
+Percebi que você tinha acabado de sair de um término, tava reclamando nas suas redes sociais
+Fui e respondi ao seu story
+Cê não respondeu, quero apagar a mensagem
+Me fez stalkear sua página do Facebook e olhar sua lista de amigos
+Vi que você seguia um conhecido
+Cê ainda nem é minha e já tô com ciúmes
+Mina promiscua me fez querer arriscar
+Curto que você não tá censurada
+
+[Refrão]
+Quando nossos filhos nos perguntarem como nos conhecemos
+Vou dizer pra eles, "Amor da Geração Z, amor de TikTok, amor de Instagram"
+Vi ela na página de explorar
+Como se eu precisasse, explorar mais fundo
+Contas sugeridas disseram que temos mutuals
+Mas cê não transa com eles, nem eu
+Quando tô com você, fico com febre de bebê
+Conheci sua mãe no TikTok
+Somos jovens e nosso amor é da Geração Z
+Minha mãe disse que isso não vai durar
+Disse pra ela, "Vamos ver"
+Eles dizem que nosso relacionamento é infantil
+Cê é o meu bem, então eu concordo
+Começou com uma curtida no Instagram
+Agora cê tá pronta pra um passeio, igual um gângster
+
+[Verso 2]
+Se não fosse pelo algoritmo, eu não teria encontrado minha mulher
+Tamo brincando e agindo igual crianças, me deu um sentimento nostálgico
+Te levei em todas aquelas viagens, agora cê fez meu contador viajar
+Te mandei cem rosas
+Não é como se você fosse daqui, já dirigi mil e seiscentos quilômetros
+Cê ainda nem me incomodou, ainda não vi suas red flags
+Ficou com raiva e me chamou de idiota
+Me deixou viciado, me sinto igual um cracudo
+No banco de passageiro me olhado com o canto dos olhos, é a síndrome de personagem principal
+Cê nem precisa conectar ao Wi-Fi, vamos só nos conectar e largar o iPhone
+Ela curtiu minha publicação, eu curti sua publicação
+Amor a primeira vista, amor a primeira deslizada
+Não é perfeito, mas tô tentando aprender
+Espero que valha a pena quando ficarmos velhos
+Ainda me recuperando, não tô bem, então tô paranoico que ela não vá ficar
+Talvez eu consiga ouvir um gemido, isso não é Soul Train
+Temo que não seja como nos velhos tempos`
+            },
+            {
+                title: "CONFIDENCE",
+                artist: "Kim",
+                original: `Hey, hey
+Je ne peux affronter mes peurs
+Lui dire qu'il est mon âme sœur
+Laisse-moi te faire une confidence
+Car en toi j'ai confiance
+Il a activé mes sens
+J'me maitrise plus dans ces circonstances
+Dois-je être sincère ou bien me taire ?
+Laisser planer le mystère
+Ne rien lui dire à quoi ça sert
+Lui dévoiler est nécessaire
+Dois-je être sincère ou bien me taire ?
+Laisser planer le mystère
+Ne rien lui dire à quoi ça sert
+Lui dévoiler est nécessaire
+
+Expliquer la naissance de cet espoir
+Franchement, je n' pourrais pas
+Y penser autant chez moi le soir
+Honnêtement ça n'me ressemble pas
+Comment peut-il ainsi ignorer
+Qu'entre ses mains il n'est qu'un objet
+Qu'elle le considère comme un jouet
+Alors que moi, il me plait
+
+Je le sens, c'est lui l'homme de ma vie
+Sa douce voix sans cesse me chavire
+Son parfum m'enivre, je sens le désir
+Je veux qu'il soit mon avenir
+Je le sens, c'est lui l'homme de ma vie
+Sa douce voix sans cesse me chavire
+Son parfum m'enivre, je sens le désir
+Je veux qu'il soit mon avenir
+
+De lui exprimer ainsi mes sentiments
+Franchement, je n' pourrais pas
+Lui dire que maintenant, j'ai des tourments
+Honnêtement ça n'me ressemble pas
+Sincèrement, je voudrais tellement l'aider
+Oui des jours être à ses côtés
+Lui montrer combien je peux l'aimer
+Mais tout cela ne reste qu'un souhait
+
+Je le sens, c'est lui l'homme de ma vie
+Sa douce voix sans cesse me chavire
+Son parfum m'enivre, je sens le désir
+Je veux qu'il soit mon avenir
+Je le sens, c'est lui l'homme de ma vie
+Sa douce voix sans cesse me chavire
+Son parfum m'enivre, je sens le désir
+Je veux qu'il soit mon avenir
+
+(Dis-lui) je n'ose pas
+(Dis-lui) je n'y arrive pas
+(Dis-lui) en ai-je le droit ?
+(Dis-lui) je le veux pour moi
+(Dis-lui) je n'y crois pas
+(Dis-lui) veut-il de moi?
+(Dis-lui) c'est plus qu'un espoir`,
+                translation: `Eu não posso enfrentar meus medos
+Diga-lhe que ele era minha alma gêmea
+Deixe-me fazer-lhe uma confiança
+eu posso enfrentar meus medos
+Diga-lhe que ele era minha alma gêmea
+Deixe-me fazer-lhe uma confiança
+Para em você eu confio
+Ele atrair os meus sentidos
+J'me mais domínio nesta circunstância é
+Eu tenho que ser sincero ou silenciosa
+Vamos falar do mistério
+Não diga a ele que é seu
+Ele revelar é necessária
+Explique o nascimento desta esperança
+Francamente eu não n' pourrais
+pencer tão em casa na noite Y
+Honestamente não como n'me
+Como pode, assim, ignorado
+Que entre as mãos é apenas um brinquedo
+Enquanto me que eu quiser
+
+eu sinto que ele é o homem da minha vida
+Seus vira suaves voz me constantemente
+A fragrância me ennivre, sinto-me desejar
+Eu quero ser o meu futuro
+Ao expressar bem, mas sentindo
+Francamente eu não n' pourrais
+Diga a ele que agora eu tenho dores
+Honestamente não como n'me
+Honestamente, eu adoraria ajudar
+Sim, hoje em dia a ser avaliado
+Mostre-lhe quanto eu a amo
+Mas tudo isso permanece apenas um desejo
+
+eu sinto que ele é o homem da minha vida
+Seus vira suaves voz me constantemente
+A fragrância me ennivre, sinto-me desejar
+Eu quero ser o meu futuro
+
+disse ele
+não me atrevo
+disse ele
+eu não posso
+disse ele
+Tenho o direito
+disse ele
+que eu quero para mim
+disse ele
+Eu não acredito
+disse ele
+ele quer de mim
+disse ele
+É mais do que esperança
+disse ele
+eu sinto que ele é o homem da minha vida
+Seus vira suaves voz me constantemente
+A fragrância me ennivre, sinto-me desejar
+Eu quero ser o meu futuro`
+            },
+            {
+                title: "FANTASMAS",
+                artist: "Humbe",
+                original: `Del gran sueño
+No me quiero despertar
+Y me falla Un poco más mi realidad
+Aún los llevo Pasando por la yugular
+Y el recuerdo
+Se convierte temporal
+En esta casa no existen fantasmas
+Son puros recuerdos
+De tiempos ajenos
+De buenos momentos
+En el cielo volaban los buitres
+Que auguran deceso El fin de los tiempos
+Nos hacemos eternos
+Tantas fotos llenando los marcos
+Mi propio museo
+No hay muchos trofeos Con ustedes, tengo
+Y aunque te lleve en la sangre
+Me duele sentirte tan lejos Destellas el cielo
+Y ahora te celebro
+Lo sigo intentando Tan cerca el impacto
+Hay que ser bien fuertes Pa' ver a la muerte Derecho y honrado
+Cansa'o de pensarlo, oh
+No puedo evitarlo Quiero estar juntitos
+Tomarme contigo un último trago
+Oh-oh, oh-oh-oh (un último trago)
+Ya viví lo que pude vivir
+Perdón que me tenga que ir
+En la noche, conquisto el silencio
+Y la ausencia del ruido genera un vacío
+Perdón que me tenga que ir
+Perdón que me tenga que ir
+Oh, oh, oh, oh-oh-oh-oh
+En esta casa no existen fantasmas
+Son puros recuerdos Son mil sentimientos
+De lo que vivimos Cuando tú estabas aquí`,
+                translation: `De um grande sonho
+Não quero acordar
+E a minha realidade
+Falha um pouco mais
+Ainda os levo
+Passando pela jugular
+E a lembrança
+Se torna temporal
+Nesta casa não existem fantasmas
+São apenas lembranças
+De tempos alheios
+De bons momentos
+No céu voavam os abutres
+Que anunciam morte
+O fim dos tempos
+Nos tornamos eternos
+Tantas fotos enchendo as molduras
+Meu próprio museu
+Não há muitos troféus
+Com vocês, eu tenho
+E embora eu te leve no sangue
+Dói sentir você tão longe
+Você ilumina o céu
+E agora eu te celebro
+Eu continuo tentando
+Tão perto o impacto
+É preciso ser muito forte
+Pra encarar a morte
+De frente e com honra
+Cansado de pensar nisso, oh
+Não posso evitar
+Quero estar juntinhos
+Tomar com você um último gole
+Oh-oh, oh-oh-oh (um último gole)
+Já vivi o que pude viver
+Perdão por ter que partir
+Na noite, conquisto o silêncio
+E a ausência do ruído gera um vazio
+Perdão por ter que partir
+Perdão por ter que partir
+Oh, oh, oh, oh-oh-oh-oh
+Nesta casa não existem fantasmas
+São apenas lembranças
+São mil sentimentos
+Do que vivemos
+Quando você estava aqui`
+            },
+            {
+                title: "SARA PERCHÉ TI AMO",
+                artist: "Ricchi e Poveri",
+                original: `Che confusione, sarà perché ti amo
+È un'emozione che cresce piano piano
+Stringimi forte e stammi più vicino
+Se ci sto bene, sarà perché ti amo
+Io canto al ritmo del dolce tuo respiro
+È primavera, sarà perché ti amo
+Cade una stella, ma dimmi dove siamo
+Che te ne frega, sarà perché ti amo
+E vola, vola, si sa
+Sempre più in alto si va
+E vola, vola con me
+Il mondo è matto perché
+E se l'amore non c'è
+Basta una sola canzone
+Per far confusione fuori e dentro di te
+E vola, vola, si sa
+Sempre più in alto si va
+E vola, vola con me
+Il mondo è matto perché
+E se l'amore non c'è
+Basta una sola canzone
+Per far confusione fuori e dentro di te
+Ma, dopotutto, che cosa c'è di strano ?
+È una canzone, sarà perché ti amo
+Se cade il mondo, allora ci spostiamo
+Se cade il mondo, sarà perché ti amo
+Stringimi forte e stammi più vicino
+È così bello che non mi sembra vero
+Se il mondo è matto, che cosa c'è di strano ?
+Matto per matto, almeno noi ci amiamo
+E vola, vola, si sa
+Sempre più in alto si va
+E vola, vola con me
+Il mondo è matto perché
+E se l'amore non c'è
+Basta una sola canzone
+Per far confusione fuori e dentro di te
+E vola, vola si va
+Sarà perché ti amo
+E vola, vola con me
+E stammi più vicino
+E se l'amore non c'è
+Ma dimmi dove siamo
+Che confusione, sarà perché ti amo`,
+                translation: `Que confusão, será porque te amo
+É uma emoção que cresce devagarinho
+Abraça-me forte e fica mais perto
+Se eu me sinto bem, será porque te amo
+Eu canto no ritmo da tua doce respiração
+É primavera, será porque te amo
+Cai uma estrela, mas me diz onde estamos
+Que te importa, será porque te amo
+E voa, voa, você sabe
+Cada vez mais alto se vai
+E voa, voa comigo
+O mundo é louco porque
+E se o amor não está
+Basta uma única canção
+Para fazer confusão fora e dentro de você
+E voa, voa, se vai
+Cada vez mais alto se vai
+E voa, voa comigo
+O mundo é louco porque
+E se o amor não está
+Basta uma única canção
+Para fazer confusão fora e dentro de você
+Mas, afinal, o que há de estranho?
+É uma canção, será porque te amo
+Se o mundo cair, então nos mudamos
+Se o mundo cair, será porque te amo
+Abraça-me forte e fica mais perto
+É tão bonito que não parece real
+Se o mundo é louco, o que há de estranho?
+Louco por louco, pelo menos nós nos amamos
+E voa, voa, você sabe
+Cada vez mais alto se vai
+E voa, voa comigo
+O mundo é louco porque
+E se o amor não está
+Basta uma única canção
+Para fazer confusão fora e dentro de você
+E voa, voa, se vai
+Será porque te amo
+E voa, voa comigo
+E fica mais perto
+E se o amor não está
+Mas me diz onde estamos
+Que confusão, será porque te amo`
+            },
+            {
+                title: "Сквозь снег (Através da Neve)",
+                artist: "Desconhecido",
+                original: `Куплет 1
+Тихо падает снег на плечи,
+Город спит в серебре ночном.
+Я ищу твои тёплые речи
+В каждом свете окна пустом.
+
+Припев
+Сквозь снег, сквозь ветер и тьму
+Я к тебе всё равно дойду.
+Если мир вдруг погаснет во мгле —
+Я зажгу своё сердце тебе.
+
+Куплет 2
+По следам, что метель стирает,
+Я иду, не боясь высоты.
+Даже если рассвет растает,
+Мне достаточно знать, что есть ты.
+
+Припев
+Сквозь снег, сквозь ветер и тьму
+Я к тебе всё равно дойду.
+Если мир вдруг погаснет во мгле —
+Я зажгу своё сердце тебе.
+
+Бридж
+Пусть мороз обжигает руки,
+Пусть дороги ведут в никуда,
+Я услышу твой голос в разлуке —
+Он моя путеводная звезда.
+
+Финал (Припев)
+Сквозь снег, сквозь ветер и тьму
+Я к тебе всё равно дойду.
+Если мир вдруг погаснет во мгле —
+Я останусь огнём в твоей судьбе.`,
+                translation: `"Através da Neve"
+
+Verso 1
+A neve cai suavemente sobre os ombros,
+A cidade dorme na prata da noite.
+Eu procuro tuas palavras calorosas
+Em cada luz de janela vazia.
+
+Refrão
+Através da neve, do vento e da escuridão
+Eu ainda assim chegarei até você.
+Se o mundo de repente se apagar na neblina —
+Acenderei meu coração para você.
+
+Verso 2
+Pelos rastros que a tempestade apaga,
+Eu caminho, sem medo da altura.
+Mesmo que o amanhecer desapareça,
+Para mim basta saber que você existe.
+
+Refrão
+Através da neve, do vento e da escuridão
+Eu ainda assim chegarei até você.
+Se o mundo de repente se apagar na neblina —
+Acenderei meu coração para você.
+
+Ponte
+Que o frio queime minhas mãos,
+Que as estradas levem a lugar nenhum,
+Eu ouvirei tua voz na distância —
+Ela é minha estrela guia.
+
+Final (Refrão)
+Através da neve, do vento e da escuridão
+Eu ainda assim chegarei até você.
+Se o mundo de repente se apagar na neblina —
+Eu permanecerei como fogo no teu destino.`
+            }
+        ];
+
+        // Função para renderizar as músicas
+        function renderSongs() {
+            const container = document.getElementById('songs-container');
+            
+            songs.forEach((song, index) => {
+                const card = document.createElement('div');
+                card.className = 'song-card';
+                
+                card.innerHTML = `
+                    <h2>${song.title}</h2>
+                    <h3>${song.artist}</h3>
+                    
+                    <div class="lyrics-section">
+                        <strong>Original:</strong><br>
+                        ${song.original}
+                    </div>
+                    
+                    <div class="translation-section" id="trans-${index}">
+                        <strong>Tradução:</strong><br>
+                        ${song.translation}
+                    </div>
+                    
+                    <button onclick="toggleTranslation(${index})">Ver Tradução</button>
+                `;
+                
+                container.appendChild(card);
+            });
+        }
+
+        // Função para alternar a visualização da tradução
+        function toggleTranslation(index) {
+            const transSection = document.getElementById(`trans-${index}`);
+            const button = event.target;
+            
+            if (transSection.classList.contains('visible')) {
+                transSection.classList.remove('visible');
+                button.textContent = "Ver Tradução";
+            } else {
+                transSection.classList.add('visible');
+                button.textContent = "Ocultar Tradução";
+            }
+        }
+
+        // Inicializar o site
+        document.addEventListener('DOMContentLoaded', renderSongs);
+    </script>
+</body>
+</html>
+```
